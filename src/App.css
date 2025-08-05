@@ -1,0 +1,63 @@
+
+.ngoimg{
+  display: block;
+  margin-left: 10%;
+  text-align: center;
+  width:80%;
+  height:550px; 
+  background-image: url("/Ngo1.png");
+}
+.ngoimgtext{
+  padding-top:20px;
+  font-family: 'Playfair Display', serif;
+}
+
+.ngosecondtext{
+  font-family: 'Poppins', sans-serif;
+}
+
+.threedivclass{
+  text-align: center;
+}  
+.override{
+  width:28%;
+  background-color: white;
+  border:1px solid black;
+  border-radius: 5%;
+  margin: 35px;
+  padding:10px
+}
+
+.floatdiv{
+  text-align: center  ;
+  margin:30px;
+  padding:20px;
+}
+
+.floatimg{
+  margin:20px;
+  margin-top: 0px;
+}
+
+.floattext{
+  font-size:large;
+}
+
+.footerdiv{
+  width:100%;
+  height:100px;
+  background-color: white;
+  text-align: center;
+}
+
+.footerbottomdiv{
+  display: flex;
+  gap:20px;
+  justify-content: center;
+  padding-top:10px;
+  border-top:1px solid black;
+}
+
+.footerdivheadline{
+  font-family: 'Playfair Display', serif;
+}
